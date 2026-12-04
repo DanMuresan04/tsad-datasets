@@ -1,0 +1,9 @@
+# Only water, room and syndrift4 are published for now; everything else stays local.
+/*
+!/.gitignore
+!/README.md
+!/water/
+!/room/
+!/syndrift4/
+__pycache__/
+*.pyc

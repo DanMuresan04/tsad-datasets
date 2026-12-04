@@ -1,0 +1,2140 @@
+timeseries:
+- name: drift4w2
+  length: 110000
+  channels: 4
+  base-oscillations:
+  - kind: sine
+    frequency: 0.03225806451612903
+    amplitude: 0.15
+    variance: 0.03333333333333333
+    trend:
+      kind: polynomial
+      polynomial:
+      - -8.28987582824395e-16
+      - 0.00012129620456514596
+      - -1.6540391531610808e-08
+      - 7.017135801289433e-13
+      - -1.275842872961715e-17
+      - 1.0438714415141303e-22
+      - -3.163246792467061e-28
+      variance: 0.0
+  - kind: sine
+    frequency: 0.02127659574468085
+    amplitude: 0.15
+    variance: 0.03333333333333333
+    trend:
+      kind: polynomial
+      polynomial:
+      - 2.0223722193681996e-16
+      - -8.831956144049519e-05
+      - 8.029051040045016e-09
+      - -2.1897411927395503e-13
+      - 2.322452780178311e-18
+      - -8.44528283701204e-24
+      variance: 0.0
+  - kind: sine
+    frequency: 0.015873015873015872
+    amplitude: 0.15
+    variance: 0.03333333333333333
+    trend:
+      kind: polynomial
+      polynomial:
+      - 3.4623380186172945e-16
+      - 6.464646465124546e-05
+      - -3.5261707991588436e-09
+      - 5.342683029028552e-14
+      - -2.428492285922069e-19
+      variance: 0.0
+  - kind: sine
+    frequency: 0.011235955056179775
+    amplitude: 0.15
+    variance: 0.03333333333333333
+    trend:
+      kind: polynomial
+      polynomial:
+      - 1.1537776119504923e-16
+      - -3.7790199441808414e-05
+      - 1.0306418029584115e-09
+      - -6.246313957323706e-15
+      variance: 0.0
+  anomalies:
+  - exact-position: 23480
+    length: 22
+    channel: 0
+    kinds:
+    - kind: mean
+      offset: 0.9365838718059845
+    - kind: variance
+      variance: 0.3
+  - exact-position: 23469
+    length: 22
+    channel: 1
+    kinds:
+    - kind: mean
+      offset: -1.3005387770426524
+    - kind: variance
+      variance: 0.3
+  - exact-position: 23469
+    length: 22
+    channel: 2
+    kinds:
+    - kind: mean
+      offset: -1.0925506037357486
+    - kind: variance
+      variance: 0.3
+  - exact-position: 23465
+    length: 22
+    channel: 3
+    kinds:
+    - kind: mean
+      offset: -1.5465780286226551
+    - kind: variance
+      variance: 0.3
+  - exact-position: 25016
+    length: 23
+    channel: 0
+    kinds:
+    - kind: mean
+      offset: 1.1522630848938458
+    - kind: variance
+      variance: 0.3
+  - exact-position: 25026
+    length: 23
+    channel: 1
+    kinds:
+    - kind: mean
+      offset: -0.8819344972278327
+    - kind: variance
+      variance: 0.3
+  - exact-position: 25022
+    length: 23
+    channel: 2
+    kinds:
+    - kind: mean
+      offset: 0.956479551559426
+    - kind: variance
+      variance: 0.3
+  - exact-position: 25018
+    length: 23
+    channel: 3
+    kinds:
+    - kind: mean
+      offset: -1.139100717799086
+    - kind: variance
+      variance: 0.3
+  - exact-position: 25229
+    length: 24
+    channel: 0
+    kinds:
+    - kind: mean
+      offset: -1.3671355731458859
+    - kind: variance
+      variance: 0.3
+  - exact-position: 25232
+    length: 24
+    channel: 1
+    kinds:
+    - kind: mean
+      offset: -1.1875601762274917
+    - kind: variance
+      variance: 0.3
+  - exact-position: 25232
+    length: 24
+    channel: 2
+    kinds:
+    - kind: mean
+      offset: 1.1856963346661957
+    - kind: variance
+      variance: 0.3
+  - exact-position: 25229
+    length: 24
+    channel: 3
+    kinds:
+    - kind: mean
+      offset: -1.1776107728952634
+    - kind: variance
+      variance: 0.3
+  - exact-position: 26153
+    length: 23
+    channel: 0
+    kinds:
+    - kind: mean
+      offset: -0.8878317572916821
+    - kind: variance
+      variance: 0.3
+  - exact-position: 26148
+    length: 23
+    channel: 1
+    kinds:
+    - kind: mean
+      offset: -1.3558655447245616
+    - kind: variance
+      variance: 0.3
+  - exact-position: 26134
+    length: 23
+    channel: 2
+    kinds:
+    - kind: mean
+      offset: 1.2447238666444234
+    - kind: variance
+      variance: 0.3
+  - exact-position: 26134
+    length: 23
+    channel: 3
+    kinds:
+    - kind: mean
+      offset: -0.8658208538562999
+    - kind: variance
+      variance: 0.3
+  - exact-position: 26699
+    length: 19
+    channel: 0
+    kinds:
+    - kind: mean
+      offset: 1.014078358108716
+    - kind: variance
+      variance: 0.3
+  - exact-position: 26687
+    length: 19
+    channel: 1
+    kinds:
+    - kind: mean
+      offset: 0.6776749749342706
+    - kind: variance
+      variance: 0.3
+  - exact-position: 26686
+    length: 19
+    channel: 2
+    kinds:
+    - kind: mean
+      offset: -1.3454565314892
+    - kind: variance
+      variance: 0.3
+  - exact-position: 26693
+    length: 19
+    channel: 3
+    kinds:
+    - kind: mean
+      offset: -1.4123019502775196
+    - kind: variance
+      variance: 0.3
+  - exact-position: 27385
+    length: 26
+    channel: 0
+    kinds:
+    - kind: mean
+      offset: 1.3859123964487818
+    - kind: variance
+      variance: 0.3
+  - exact-position: 27391
+    length: 26
+    channel: 1
+    kinds:
+    - kind: mean
+      offset: -0.812861288156378
+    - kind: variance
+      variance: 0.3
+  - exact-position: 27383
+    length: 26
+    channel: 2
+    kinds:
+    - kind: mean
+      offset: -0.6303942237967366
+    - kind: variance
+      variance: 0.3
+  - exact-position: 27385
+    length: 26
+    channel: 3
+    kinds:
+    - kind: mean
+      offset: 0.9594728877263218
+    - kind: variance
+      variance: 0.3
+  - exact-position: 28139
+    length: 23
+    channel: 0
+    kinds:
+    - kind: mean
+      offset: -0.6700039057897662
+    - kind: variance
+      variance: 0.3
+  - exact-position: 28144
+    length: 23
+    channel: 1
+    kinds:
+    - kind: mean
+      offset: -1.4764880292336415
+    - kind: variance
+      variance: 0.3
+  - exact-position: 28137
+    length: 23
+    channel: 2
+    kinds:
+    - kind: mean
+      offset: 0.6166364328570254
+    - kind: variance
+      variance: 0.3
+  - exact-position: 28148
+    length: 23
+    channel: 3
+    kinds:
+    - kind: mean
+      offset: -1.2374942589528959
+    - kind: variance
+      variance: 0.3
+  - exact-position: 30676
+    length: 21
+    channel: 0
+    kinds:
+    - kind: mean
+      offset: -1.1462604118885629
+    - kind: variance
+      variance: 0.3
+  - exact-position: 30679
+    length: 21
+    channel: 1
+    kinds:
+    - kind: mean
+      offset: 1.4544326036990312
+    - kind: variance
+      variance: 0.3
+  - exact-position: 30674
+    length: 21
+    channel: 2
+    kinds:
+    - kind: mean
+      offset: -1.2918864260141985
+    - kind: variance
+      variance: 0.3
+  - exact-position: 30687
+    length: 21
+    channel: 3
+    kinds:
+    - kind: mean
+      offset: 1.2803594064212467
+    - kind: variance
+      variance: 0.3
+  - exact-position: 31175
+    length: 19
+    channel: 0
+    kinds:
+    - kind: mean
+      offset: -0.896966656281228
+    - kind: variance
+      variance: 0.3
+  - exact-position: 31179
+    length: 19
+    channel: 1
+    kinds:
+    - kind: mean
+      offset: -1.1079662412300562
+    - kind: variance
+      variance: 0.3
+  - exact-position: 31178
+    length: 19
+    channel: 2
+    kinds:
+    - kind: mean
+      offset: 1.3620122950446805
+    - kind: variance
+      variance: 0.3
+  - exact-position: 31175
+    length: 19
+    channel: 3
+    kinds:
+    - kind: mean
+      offset: 1.5541861134537163
+    - kind: variance
+      variance: 0.3
+  - exact-position: 31381
+    length: 20
+    channel: 0
+    kinds:
+    - kind: mean
+      offset: 1.0407382657155577
+    - kind: variance
+      variance: 0.3
+  - exact-position: 31368
+    length: 20
+    channel: 1
+    kinds:
+    - kind: mean
+      offset: 1.4570401778696263
+    - kind: variance
+      variance: 0.3
+  - exact-position: 31372
+    length: 20
+    channel: 2
+    kinds:
+    - kind: mean
+      offset: 0.8473102848573526
+    - kind: variance
+      variance: 0.3
+  - exact-position: 31385
+    length: 20
+    channel: 3
+    kinds:
+    - kind: mean
+      offset: -1.3603924661166857
+    - kind: variance
+      variance: 0.3
+  - exact-position: 32295
+    length: 22
+    channel: 0
+    kinds:
+    - kind: mean
+      offset: -0.7710137775805288
+    - kind: variance
+      variance: 0.3
+  - exact-position: 32296
+    length: 22
+    channel: 1
+    kinds:
+    - kind: mean
+      offset: 0.8973158897169569
+    - kind: variance
+      variance: 0.3
+  - exact-position: 32290
+    length: 22
+    channel: 2
+    kinds:
+    - kind: mean
+      offset: -1.0343616621723881
+    - kind: variance
+      variance: 0.3
+  - exact-position: 32285
+    length: 22
+    channel: 3
+    kinds:
+    - kind: mean
+      offset: 0.6661989159910403
+    - kind: variance
+      variance: 0.3
+  - exact-position: 32984
+    length: 19
+    channel: 0
+    kinds:
+    - kind: mean
+      offset: -0.6671396309641592
+    - kind: variance
+      variance: 0.3
+  - exact-position: 32964
+    length: 19
+    channel: 1
+    kinds:
+    - kind: mean
+      offset: -1.4330369527883549
+    - kind: variance
+      variance: 0.3
+  - exact-position: 32975
+    length: 19
+    channel: 2
+    kinds:
+    - kind: mean
+      offset: -0.7088324079512509
+    - kind: variance
+      variance: 0.3
+  - exact-position: 32969
+    length: 19
+    channel: 3
+    kinds:
+    - kind: mean
+      offset: -1.5411369461024045
+    - kind: variance
+      variance: 0.3
+  - exact-position: 33291
+    length: 19
+    channel: 0
+    kinds:
+    - kind: mean
+      offset: -0.7476573842464583
+    - kind: variance
+      variance: 0.3
+  - exact-position: 33274
+    length: 19
+    channel: 1
+    kinds:
+    - kind: mean
+      offset: -1.0385866493155667
+    - kind: variance
+      variance: 0.3
+  - exact-position: 33275
+    length: 19
+    channel: 2
+    kinds:
+    - kind: mean
+      offset: 0.8791814748943417
+    - kind: variance
+      variance: 0.3
+  - exact-position: 33293
+    length: 19
+    channel: 3
+    kinds:
+    - kind: mean
+      offset: -0.9765482600864428
+    - kind: variance
+      variance: 0.3
+  - exact-position: 34203
+    length: 19
+    channel: 0
+    kinds:
+    - kind: mean
+      offset: -1.1216700267854351
+    - kind: variance
+      variance: 0.3
+  - exact-position: 34197
+    length: 19
+    channel: 1
+    kinds:
+    - kind: mean
+      offset: -1.0315184419977408
+    - kind: variance
+      variance: 0.3
+  - exact-position: 34195
+    length: 19
+    channel: 2
+    kinds:
+    - kind: mean
+      offset: -0.680460412858421
+    - kind: variance
+      variance: 0.3
+  - exact-position: 34202
+    length: 19
+    channel: 3
+    kinds:
+    - kind: mean
+      offset: 1.4235387691149435
+    - kind: variance
+      variance: 0.3
+  - exact-position: 34759
+    length: 19
+    channel: 0
+    kinds:
+    - kind: mean
+      offset: 1.1004970480214564
+    - kind: variance
+      variance: 0.3
+  - exact-position: 34758
+    length: 19
+    channel: 1
+    kinds:
+    - kind: mean
+      offset: 1.5263859671191033
+    - kind: variance
+      variance: 0.3
+  - exact-position: 34767
+    length: 19
+    channel: 2
+    kinds:
+    - kind: mean
+      offset: -0.6644027603572005
+    - kind: variance
+      variance: 0.3
+  - exact-position: 34748
+    length: 19
+    channel: 3
+    kinds:
+    - kind: mean
+      offset: -1.2925551837444549
+    - kind: variance
+      variance: 0.3
+  - exact-position: 37138
+    length: 18
+    channel: 0
+    kinds:
+    - kind: mean
+      offset: -1.0558081092748965
+    - kind: variance
+      variance: 0.3
+  - exact-position: 37139
+    length: 18
+    channel: 1
+    kinds:
+    - kind: mean
+      offset: 1.2733743456743967
+    - kind: variance
+      variance: 0.3
+  - exact-position: 37135
+    length: 18
+    channel: 2
+    kinds:
+    - kind: mean
+      offset: -0.9987277062954796
+    - kind: variance
+      variance: 0.3
+  - exact-position: 37151
+    length: 18
+    channel: 3
+    kinds:
+    - kind: mean
+      offset: 0.6390088783674209
+    - kind: variance
+      variance: 0.3
+  - exact-position: 38231
+    length: 19
+    channel: 0
+    kinds:
+    - kind: mean
+      offset: -1.2417716339807074
+    - kind: variance
+      variance: 0.3
+  - exact-position: 38211
+    length: 19
+    channel: 1
+    kinds:
+    - kind: mean
+      offset: 1.408111061623245
+    - kind: variance
+      variance: 0.3
+  - exact-position: 38212
+    length: 19
+    channel: 2
+    kinds:
+    - kind: mean
+      offset: 1.1990937463816194
+    - kind: variance
+      variance: 0.3
+  - exact-position: 38220
+    length: 19
+    channel: 3
+    kinds:
+    - kind: mean
+      offset: -1.330659415906864
+    - kind: variance
+      variance: 0.3
+  - exact-position: 38719
+    length: 18
+    channel: 0
+    kinds:
+    - kind: mean
+      offset: 1.2797758600829012
+    - kind: variance
+      variance: 0.3
+  - exact-position: 38724
+    length: 18
+    channel: 1
+    kinds:
+    - kind: mean
+      offset: -0.9016264204565749
+    - kind: variance
+      variance: 0.3
+  - exact-position: 38714
+    length: 18
+    channel: 2
+    kinds:
+    - kind: mean
+      offset: -0.6435377980091087
+    - kind: variance
+      variance: 0.3
+  - exact-position: 38727
+    length: 18
+    channel: 3
+    kinds:
+    - kind: mean
+      offset: 1.3587717685316574
+    - kind: variance
+      variance: 0.3
+  - exact-position: 39517
+    length: 19
+    channel: 0
+    kinds:
+    - kind: mean
+      offset: -0.7002773856086244
+    - kind: variance
+      variance: 0.3
+  - exact-position: 39530
+    length: 19
+    channel: 1
+    kinds:
+    - kind: mean
+      offset: -0.8617119844913699
+    - kind: variance
+      variance: 0.3
+  - exact-position: 39516
+    length: 19
+    channel: 2
+    kinds:
+    - kind: mean
+      offset: -1.4826052068211784
+    - kind: variance
+      variance: 0.3
+  - exact-position: 39526
+    length: 19
+    channel: 3
+    kinds:
+    - kind: mean
+      offset: -0.8114326277864509
+    - kind: variance
+      variance: 0.3
+  - exact-position: 42071
+    length: 18
+    channel: 0
+    kinds:
+    - kind: mean
+      offset: -1.2835279274974705
+    - kind: variance
+      variance: 0.3
+  - exact-position: 42059
+    length: 18
+    channel: 1
+    kinds:
+    - kind: mean
+      offset: -1.1854484649891246
+    - kind: variance
+      variance: 0.3
+  - exact-position: 42074
+    length: 18
+    channel: 2
+    kinds:
+    - kind: mean
+      offset: 1.1688156652019133
+    - kind: variance
+      variance: 0.3
+  - exact-position: 42072
+    length: 18
+    channel: 3
+    kinds:
+    - kind: mean
+      offset: 1.09567420631004
+    - kind: variance
+      variance: 0.3
+  - exact-position: 45055
+    length: 23
+    channel: 0
+    kinds:
+    - kind: mean
+      offset: -1.4459186343775174
+    - kind: variance
+      variance: 0.3
+  - exact-position: 45053
+    length: 23
+    channel: 1
+    kinds:
+    - kind: mean
+      offset: 1.5587804026150565
+    - kind: variance
+      variance: 0.3
+  - exact-position: 45054
+    length: 23
+    channel: 2
+    kinds:
+    - kind: mean
+      offset: -1.2343997431985865
+    - kind: variance
+      variance: 0.3
+  - exact-position: 45059
+    length: 23
+    channel: 3
+    kinds:
+    - kind: mean
+      offset: 1.1511547133321254
+    - kind: variance
+      variance: 0.3
+  - exact-position: 46524
+    length: 23
+    channel: 0
+    kinds:
+    - kind: mean
+      offset: 0.6093365130024994
+    - kind: variance
+      variance: 0.3
+  - exact-position: 46531
+    length: 23
+    channel: 1
+    kinds:
+    - kind: mean
+      offset: -0.9189615676311877
+    - kind: variance
+      variance: 0.3
+  - exact-position: 46529
+    length: 23
+    channel: 2
+    kinds:
+    - kind: mean
+      offset: 1.3716173079387612
+    - kind: variance
+      variance: 0.3
+  - exact-position: 46523
+    length: 23
+    channel: 3
+    kinds:
+    - kind: mean
+      offset: 1.5101994355836963
+    - kind: variance
+      variance: 0.3
+  - exact-position: 47344
+    length: 19
+    channel: 0
+    kinds:
+    - kind: mean
+      offset: -1.5566384695103832
+    - kind: variance
+      variance: 0.3
+  - exact-position: 47345
+    length: 19
+    channel: 1
+    kinds:
+    - kind: mean
+      offset: 0.8082112301402308
+    - kind: variance
+      variance: 0.3
+  - exact-position: 47336
+    length: 19
+    channel: 2
+    kinds:
+    - kind: mean
+      offset: -0.6622435910545128
+    - kind: variance
+      variance: 0.3
+  - exact-position: 47345
+    length: 19
+    channel: 3
+    kinds:
+    - kind: mean
+      offset: -1.4255523179161536
+    - kind: variance
+      variance: 0.3
+  - exact-position: 48245
+    length: 19
+    channel: 0
+    kinds:
+    - kind: mean
+      offset: -1.189269883503063
+    - kind: variance
+      variance: 0.3
+  - exact-position: 48241
+    length: 19
+    channel: 1
+    kinds:
+    - kind: mean
+      offset: 1.2081861973772634
+    - kind: variance
+      variance: 0.3
+  - exact-position: 48240
+    length: 19
+    channel: 2
+    kinds:
+    - kind: mean
+      offset: 0.7267178044514033
+    - kind: variance
+      variance: 0.3
+  - exact-position: 48258
+    length: 19
+    channel: 3
+    kinds:
+    - kind: mean
+      offset: 1.5693328631627503
+    - kind: variance
+      variance: 0.3
+  - exact-position: 49474
+    length: 21
+    channel: 0
+    kinds:
+    - kind: mean
+      offset: 1.3804741980922486
+    - kind: variance
+      variance: 0.3
+  - exact-position: 49488
+    length: 21
+    channel: 1
+    kinds:
+    - kind: mean
+      offset: 1.0716936548281546
+    - kind: variance
+      variance: 0.3
+  - exact-position: 49490
+    length: 21
+    channel: 2
+    kinds:
+    - kind: mean
+      offset: 1.1420632469659264
+    - kind: variance
+      variance: 0.3
+  - exact-position: 49478
+    length: 21
+    channel: 3
+    kinds:
+    - kind: mean
+      offset: -1.1564713304998802
+    - kind: variance
+      variance: 0.3
+  - exact-position: 49795
+    length: 23
+    channel: 0
+    kinds:
+    - kind: mean
+      offset: 0.9282251949152848
+    - kind: variance
+      variance: 0.3
+  - exact-position: 49798
+    length: 23
+    channel: 1
+    kinds:
+    - kind: mean
+      offset: -1.2450193531340714
+    - kind: variance
+      variance: 0.3
+  - exact-position: 49788
+    length: 23
+    channel: 2
+    kinds:
+    - kind: mean
+      offset: -0.6807252446663612
+    - kind: variance
+      variance: 0.3
+  - exact-position: 49795
+    length: 23
+    channel: 3
+    kinds:
+    - kind: mean
+      offset: 0.7659469246983613
+    - kind: variance
+      variance: 0.3
+  - exact-position: 50699
+    length: 23
+    channel: 0
+    kinds:
+    - kind: mean
+      offset: -1.139109211797321
+    - kind: variance
+      variance: 0.3
+  - exact-position: 50703
+    length: 23
+    channel: 1
+    kinds:
+    - kind: mean
+      offset: 0.8959706463357172
+    - kind: variance
+      variance: 0.3
+  - exact-position: 50707
+    length: 23
+    channel: 2
+    kinds:
+    - kind: mean
+      offset: 0.9376976379236437
+    - kind: variance
+      variance: 0.3
+  - exact-position: 50705
+    length: 23
+    channel: 3
+    kinds:
+    - kind: mean
+      offset: 0.9960109895268723
+    - kind: variance
+      variance: 0.3
+  - exact-position: 51003
+    length: 25
+    channel: 0
+    kinds:
+    - kind: mean
+      offset: 1.4240948030072187
+    - kind: variance
+      variance: 0.3
+  - exact-position: 50996
+    length: 25
+    channel: 1
+    kinds:
+    - kind: mean
+      offset: 0.6400048543573027
+    - kind: variance
+      variance: 0.3
+  - exact-position: 51010
+    length: 25
+    channel: 2
+    kinds:
+    - kind: mean
+      offset: 1.1734957545607196
+    - kind: variance
+      variance: 0.3
+  - exact-position: 51005
+    length: 25
+    channel: 3
+    kinds:
+    - kind: mean
+      offset: 1.4059503158657465
+    - kind: variance
+      variance: 0.3
+  - exact-position: 51779
+    length: 18
+    channel: 0
+    kinds:
+    - kind: mean
+      offset: -0.649784151095288
+    - kind: variance
+      variance: 0.3
+  - exact-position: 51778
+    length: 18
+    channel: 1
+    kinds:
+    - kind: mean
+      offset: 1.0830992061070446
+    - kind: variance
+      variance: 0.3
+  - exact-position: 51792
+    length: 18
+    channel: 2
+    kinds:
+    - kind: mean
+      offset: 1.2505268753262362
+    - kind: variance
+      variance: 0.3
+  - exact-position: 51783
+    length: 18
+    channel: 3
+    kinds:
+    - kind: mean
+      offset: 1.2893510851301524
+    - kind: variance
+      variance: 0.3
+  - exact-position: 56705
+    length: 20
+    channel: 0
+    kinds:
+    - kind: mean
+      offset: 1.4031984540825229
+    - kind: variance
+      variance: 0.3
+  - exact-position: 56691
+    length: 20
+    channel: 1
+    kinds:
+    - kind: mean
+      offset: -0.6644563479004534
+    - kind: variance
+      variance: 0.3
+  - exact-position: 56709
+    length: 20
+    channel: 2
+    kinds:
+    - kind: mean
+      offset: 1.292674573986536
+    - kind: variance
+      variance: 0.3
+  - exact-position: 56698
+    length: 20
+    channel: 3
+    kinds:
+    - kind: mean
+      offset: 0.8317905210317834
+    - kind: variance
+      variance: 0.3
+  - exact-position: 58013
+    length: 24
+    channel: 0
+    kinds:
+    - kind: mean
+      offset: -1.0479386674240279
+    - kind: variance
+      variance: 0.3
+  - exact-position: 58003
+    length: 24
+    channel: 1
+    kinds:
+    - kind: mean
+      offset: 1.1638118467416634
+    - kind: variance
+      variance: 0.3
+  - exact-position: 58013
+    length: 24
+    channel: 2
+    kinds:
+    - kind: mean
+      offset: -0.9853575040262078
+    - kind: variance
+      variance: 0.3
+  - exact-position: 57996
+    length: 24
+    channel: 3
+    kinds:
+    - kind: mean
+      offset: -0.8740367883904557
+    - kind: variance
+      variance: 0.3
+  - exact-position: 59582
+    length: 20
+    channel: 0
+    kinds:
+    - kind: mean
+      offset: 1.4010331541839163
+    - kind: variance
+      variance: 0.3
+  - exact-position: 59579
+    length: 20
+    channel: 1
+    kinds:
+    - kind: mean
+      offset: -1.082148038157167
+    - kind: variance
+      variance: 0.3
+  - exact-position: 59582
+    length: 20
+    channel: 2
+    kinds:
+    - kind: mean
+      offset: -0.7680266410089214
+    - kind: variance
+      variance: 0.3
+  - exact-position: 59565
+    length: 20
+    channel: 3
+    kinds:
+    - kind: mean
+      offset: 1.0217421969341645
+    - kind: variance
+      variance: 0.3
+  - exact-position: 62159
+    length: 21
+    channel: 0
+    kinds:
+    - kind: mean
+      offset: -0.6709247473981412
+    - kind: variance
+      variance: 0.3
+  - exact-position: 62168
+    length: 21
+    channel: 1
+    kinds:
+    - kind: mean
+      offset: -0.6809848358521695
+    - kind: variance
+      variance: 0.3
+  - exact-position: 62168
+    length: 21
+    channel: 2
+    kinds:
+    - kind: mean
+      offset: 0.8946046678590935
+    - kind: variance
+      variance: 0.3
+  - exact-position: 62161
+    length: 21
+    channel: 3
+    kinds:
+    - kind: mean
+      offset: -0.6117315579750944
+    - kind: variance
+      variance: 0.3
+  - exact-position: 63105
+    length: 26
+    channel: 0
+    kinds:
+    - kind: mean
+      offset: -1.0467110841522125
+    - kind: variance
+      variance: 0.3
+  - exact-position: 63101
+    length: 26
+    channel: 1
+    kinds:
+    - kind: mean
+      offset: 1.2552002830474835
+    - kind: variance
+      variance: 0.3
+  - exact-position: 63092
+    length: 26
+    channel: 2
+    kinds:
+    - kind: mean
+      offset: -1.2671128595250873
+    - kind: variance
+      variance: 0.3
+  - exact-position: 63092
+    length: 26
+    channel: 3
+    kinds:
+    - kind: mean
+      offset: -1.1128218711057256
+    - kind: variance
+      variance: 0.3
+  - exact-position: 63394
+    length: 22
+    channel: 0
+    kinds:
+    - kind: mean
+      offset: 1.5768195198389146
+    - kind: variance
+      variance: 0.3
+  - exact-position: 63378
+    length: 22
+    channel: 1
+    kinds:
+    - kind: mean
+      offset: 1.4381209151831027
+    - kind: variance
+      variance: 0.3
+  - exact-position: 63376
+    length: 22
+    channel: 2
+    kinds:
+    - kind: mean
+      offset: 1.1876780995284806
+    - kind: variance
+      variance: 0.3
+  - exact-position: 63393
+    length: 22
+    channel: 3
+    kinds:
+    - kind: mean
+      offset: 0.6210831172515745
+    - kind: variance
+      variance: 0.3
+  - exact-position: 63634
+    length: 23
+    channel: 0
+    kinds:
+    - kind: mean
+      offset: -0.923829173188039
+    - kind: variance
+      variance: 0.3
+  - exact-position: 63634
+    length: 23
+    channel: 1
+    kinds:
+    - kind: mean
+      offset: 1.3218499783292144
+    - kind: variance
+      variance: 0.3
+  - exact-position: 63630
+    length: 23
+    channel: 2
+    kinds:
+    - kind: mean
+      offset: 1.1005550312559933
+    - kind: variance
+      variance: 0.3
+  - exact-position: 63642
+    length: 23
+    channel: 3
+    kinds:
+    - kind: mean
+      offset: 1.5203517278202683
+    - kind: variance
+      variance: 0.3
+  - exact-position: 68649
+    length: 19
+    channel: 0
+    kinds:
+    - kind: mean
+      offset: -0.6862786491072089
+    - kind: variance
+      variance: 0.3
+  - exact-position: 68634
+    length: 19
+    channel: 1
+    kinds:
+    - kind: mean
+      offset: 0.616202921595738
+    - kind: variance
+      variance: 0.3
+  - exact-position: 68630
+    length: 19
+    channel: 2
+    kinds:
+    - kind: mean
+      offset: -1.5686000754204121
+    - kind: variance
+      variance: 0.3
+  - exact-position: 68638
+    length: 19
+    channel: 3
+    kinds:
+    - kind: mean
+      offset: -0.7467463901716638
+    - kind: variance
+      variance: 0.3
+  - exact-position: 71874
+    length: 20
+    channel: 0
+    kinds:
+    - kind: mean
+      offset: -1.239398993467175
+    - kind: variance
+      variance: 0.3
+  - exact-position: 71872
+    length: 20
+    channel: 1
+    kinds:
+    - kind: mean
+      offset: -1.1473016275675558
+    - kind: variance
+      variance: 0.3
+  - exact-position: 71876
+    length: 20
+    channel: 2
+    kinds:
+    - kind: mean
+      offset: -1.5551478359735391
+    - kind: variance
+      variance: 0.3
+  - exact-position: 71876
+    length: 20
+    channel: 3
+    kinds:
+    - kind: mean
+      offset: 1.0883479886584122
+    - kind: variance
+      variance: 0.3
+  - exact-position: 73735
+    length: 19
+    channel: 0
+    kinds:
+    - kind: mean
+      offset: -1.537799970765783
+    - kind: variance
+      variance: 0.3
+  - exact-position: 73746
+    length: 19
+    channel: 1
+    kinds:
+    - kind: mean
+      offset: 0.7611893739567548
+    - kind: variance
+      variance: 0.3
+  - exact-position: 73741
+    length: 19
+    channel: 2
+    kinds:
+    - kind: mean
+      offset: 1.2502557939720549
+    - kind: variance
+      variance: 0.3
+  - exact-position: 73754
+    length: 19
+    channel: 3
+    kinds:
+    - kind: mean
+      offset: 1.5811849283425154
+    - kind: variance
+      variance: 0.3
+  - exact-position: 75023
+    length: 18
+    channel: 0
+    kinds:
+    - kind: mean
+      offset: 0.6562301254707478
+    - kind: variance
+      variance: 0.3
+  - exact-position: 75023
+    length: 18
+    channel: 1
+    kinds:
+    - kind: mean
+      offset: -1.4377755212133638
+    - kind: variance
+      variance: 0.3
+  - exact-position: 75021
+    length: 18
+    channel: 2
+    kinds:
+    - kind: mean
+      offset: -0.9798025515046102
+    - kind: variance
+      variance: 0.3
+  - exact-position: 75027
+    length: 18
+    channel: 3
+    kinds:
+    - kind: mean
+      offset: 0.8120286067173124
+    - kind: variance
+      variance: 0.3
+  - exact-position: 76400
+    length: 26
+    channel: 0
+    kinds:
+    - kind: mean
+      offset: -0.8814810192137199
+    - kind: variance
+      variance: 0.3
+  - exact-position: 76407
+    length: 26
+    channel: 1
+    kinds:
+    - kind: mean
+      offset: -1.5717525733779998
+    - kind: variance
+      variance: 0.3
+  - exact-position: 76405
+    length: 26
+    channel: 2
+    kinds:
+    - kind: mean
+      offset: -0.971279475336053
+    - kind: variance
+      variance: 0.3
+  - exact-position: 76400
+    length: 26
+    channel: 3
+    kinds:
+    - kind: mean
+      offset: 1.4699600358656448
+    - kind: variance
+      variance: 0.3
+  - exact-position: 78141
+    length: 19
+    channel: 0
+    kinds:
+    - kind: mean
+      offset: 0.6655213777564952
+    - kind: variance
+      variance: 0.3
+  - exact-position: 78126
+    length: 19
+    channel: 1
+    kinds:
+    - kind: mean
+      offset: -0.8627766894345126
+    - kind: variance
+      variance: 0.3
+  - exact-position: 78141
+    length: 19
+    channel: 2
+    kinds:
+    - kind: mean
+      offset: -0.6942367375939451
+    - kind: variance
+      variance: 0.3
+  - exact-position: 78131
+    length: 19
+    channel: 3
+    kinds:
+    - kind: mean
+      offset: 1.4049903695171908
+    - kind: variance
+      variance: 0.3
+  - exact-position: 80285
+    length: 19
+    channel: 0
+    kinds:
+    - kind: mean
+      offset: -1.360847717683796
+    - kind: variance
+      variance: 0.3
+  - exact-position: 80290
+    length: 19
+    channel: 1
+    kinds:
+    - kind: mean
+      offset: -1.3776741997731459
+    - kind: variance
+      variance: 0.3
+  - exact-position: 80303
+    length: 19
+    channel: 2
+    kinds:
+    - kind: mean
+      offset: 1.2628029932879565
+    - kind: variance
+      variance: 0.3
+  - exact-position: 80285
+    length: 19
+    channel: 3
+    kinds:
+    - kind: mean
+      offset: -1.0580264197776148
+    - kind: variance
+      variance: 0.3
+  - exact-position: 80930
+    length: 19
+    channel: 0
+    kinds:
+    - kind: mean
+      offset: 1.3145597117455248
+    - kind: variance
+      variance: 0.3
+  - exact-position: 80928
+    length: 19
+    channel: 1
+    kinds:
+    - kind: mean
+      offset: 0.6135394597895036
+    - kind: variance
+      variance: 0.3
+  - exact-position: 80930
+    length: 19
+    channel: 2
+    kinds:
+    - kind: mean
+      offset: 1.259460612960837
+    - kind: variance
+      variance: 0.3
+  - exact-position: 80915
+    length: 19
+    channel: 3
+    kinds:
+    - kind: mean
+      offset: -0.7449855639893781
+    - kind: variance
+      variance: 0.3
+  - exact-position: 83058
+    length: 25
+    channel: 0
+    kinds:
+    - kind: mean
+      offset: -1.389866159241687
+    - kind: variance
+      variance: 0.3
+  - exact-position: 83068
+    length: 25
+    channel: 1
+    kinds:
+    - kind: mean
+      offset: -1.3395047965247349
+    - kind: variance
+      variance: 0.3
+  - exact-position: 83064
+    length: 25
+    channel: 2
+    kinds:
+    - kind: mean
+      offset: 0.7032215057141017
+    - kind: variance
+      variance: 0.3
+  - exact-position: 83073
+    length: 25
+    channel: 3
+    kinds:
+    - kind: mean
+      offset: -1.4526098420907585
+    - kind: variance
+      variance: 0.3
+  - exact-position: 83840
+    length: 21
+    channel: 0
+    kinds:
+    - kind: mean
+      offset: -1.2950168756082525
+    - kind: variance
+      variance: 0.3
+  - exact-position: 83830
+    length: 21
+    channel: 1
+    kinds:
+    - kind: mean
+      offset: -1.4488616129837766
+    - kind: variance
+      variance: 0.3
+  - exact-position: 83836
+    length: 21
+    channel: 2
+    kinds:
+    - kind: mean
+      offset: 0.8628844411125396
+    - kind: variance
+      variance: 0.3
+  - exact-position: 83835
+    length: 21
+    channel: 3
+    kinds:
+    - kind: mean
+      offset: -0.9372400862762081
+    - kind: variance
+      variance: 0.3
+  - exact-position: 86709
+    length: 19
+    channel: 0
+    kinds:
+    - kind: mean
+      offset: -1.531006487406527
+    - kind: variance
+      variance: 0.3
+  - exact-position: 86707
+    length: 19
+    channel: 1
+    kinds:
+    - kind: mean
+      offset: -1.3019166278952945
+    - kind: variance
+      variance: 0.3
+  - exact-position: 86705
+    length: 19
+    channel: 2
+    kinds:
+    - kind: mean
+      offset: -1.498901421443859
+    - kind: variance
+      variance: 0.3
+  - exact-position: 86708
+    length: 19
+    channel: 3
+    kinds:
+    - kind: mean
+      offset: 0.9949254608949889
+    - kind: variance
+      variance: 0.3
+  - exact-position: 89028
+    length: 19
+    channel: 0
+    kinds:
+    - kind: mean
+      offset: -0.8466231879642369
+    - kind: variance
+      variance: 0.3
+  - exact-position: 89030
+    length: 19
+    channel: 1
+    kinds:
+    - kind: mean
+      offset: 0.7138049631061983
+    - kind: variance
+      variance: 0.3
+  - exact-position: 89033
+    length: 19
+    channel: 2
+    kinds:
+    - kind: mean
+      offset: 1.1371327845871333
+    - kind: variance
+      variance: 0.3
+  - exact-position: 89034
+    length: 19
+    channel: 3
+    kinds:
+    - kind: mean
+      offset: 1.449545261794717
+    - kind: variance
+      variance: 0.3
+  - exact-position: 89690
+    length: 24
+    channel: 0
+    kinds:
+    - kind: mean
+      offset: 1.534606507037176
+    - kind: variance
+      variance: 0.3
+  - exact-position: 89708
+    length: 24
+    channel: 1
+    kinds:
+    - kind: mean
+      offset: 1.3764204149291381
+    - kind: variance
+      variance: 0.3
+  - exact-position: 89710
+    length: 24
+    channel: 2
+    kinds:
+    - kind: mean
+      offset: -0.8579970867730873
+    - kind: variance
+      variance: 0.3
+  - exact-position: 89710
+    length: 24
+    channel: 3
+    kinds:
+    - kind: mean
+      offset: -0.6516148599262558
+    - kind: variance
+      variance: 0.3
+  - exact-position: 91044
+    length: 20
+    channel: 0
+    kinds:
+    - kind: mean
+      offset: 1.373260580243162
+    - kind: variance
+      variance: 0.3
+  - exact-position: 91040
+    length: 20
+    channel: 1
+    kinds:
+    - kind: mean
+      offset: -1.0960500032187959
+    - kind: variance
+      variance: 0.3
+  - exact-position: 91027
+    length: 20
+    channel: 2
+    kinds:
+    - kind: mean
+      offset: -0.651632446280689
+    - kind: variance
+      variance: 0.3
+  - exact-position: 91036
+    length: 20
+    channel: 3
+    kinds:
+    - kind: mean
+      offset: -1.0052082039353298
+    - kind: variance
+      variance: 0.3
+  - exact-position: 93245
+    length: 25
+    channel: 0
+    kinds:
+    - kind: mean
+      offset: -1.4234076454186289
+    - kind: variance
+      variance: 0.3
+  - exact-position: 93242
+    length: 25
+    channel: 1
+    kinds:
+    - kind: mean
+      offset: 1.202828119665032
+    - kind: variance
+      variance: 0.3
+  - exact-position: 93239
+    length: 25
+    channel: 2
+    kinds:
+    - kind: mean
+      offset: 1.4952962488811345
+    - kind: variance
+      variance: 0.3
+  - exact-position: 93243
+    length: 25
+    channel: 3
+    kinds:
+    - kind: mean
+      offset: 1.022814555483742
+    - kind: variance
+      variance: 0.3
+  - exact-position: 93705
+    length: 24
+    channel: 0
+    kinds:
+    - kind: mean
+      offset: 1.1602448413836672
+    - kind: variance
+      variance: 0.3
+  - exact-position: 93697
+    length: 24
+    channel: 1
+    kinds:
+    - kind: mean
+      offset: 1.2691625097970216
+    - kind: variance
+      variance: 0.3
+  - exact-position: 93710
+    length: 24
+    channel: 2
+    kinds:
+    - kind: mean
+      offset: -0.841128059961244
+    - kind: variance
+      variance: 0.3
+  - exact-position: 93690
+    length: 24
+    channel: 3
+    kinds:
+    - kind: mean
+      offset: -1.2184528721160044
+    - kind: variance
+      variance: 0.3
+  - exact-position: 96987
+    length: 20
+    channel: 0
+    kinds:
+    - kind: mean
+      offset: 1.3247018652023068
+    - kind: variance
+      variance: 0.3
+  - exact-position: 96974
+    length: 20
+    channel: 1
+    kinds:
+    - kind: mean
+      offset: -1.3049809588931822
+    - kind: variance
+      variance: 0.3
+  - exact-position: 96968
+    length: 20
+    channel: 2
+    kinds:
+    - kind: mean
+      offset: 1.2597407534390892
+    - kind: variance
+      variance: 0.3
+  - exact-position: 96987
+    length: 20
+    channel: 3
+    kinds:
+    - kind: mean
+      offset: 1.546994367286926
+    - kind: variance
+      variance: 0.3
+  - exact-position: 98815
+    length: 25
+    channel: 0
+    kinds:
+    - kind: mean
+      offset: -0.8588723824408332
+    - kind: variance
+      variance: 0.3
+  - exact-position: 98801
+    length: 25
+    channel: 1
+    kinds:
+    - kind: mean
+      offset: -0.7503472780006132
+    - kind: variance
+      variance: 0.3
+  - exact-position: 98813
+    length: 25
+    channel: 2
+    kinds:
+    - kind: mean
+      offset: 1.4389138417865706
+    - kind: variance
+      variance: 0.3
+  - exact-position: 98808
+    length: 25
+    channel: 3
+    kinds:
+    - kind: mean
+      offset: 1.149340746305812
+    - kind: variance
+      variance: 0.3
+  - exact-position: 99298
+    length: 18
+    channel: 0
+    kinds:
+    - kind: mean
+      offset: -1.5688532503613823
+    - kind: variance
+      variance: 0.3
+  - exact-position: 99300
+    length: 18
+    channel: 1
+    kinds:
+    - kind: mean
+      offset: -1.2312403603476159
+    - kind: variance
+      variance: 0.3
+  - exact-position: 99283
+    length: 18
+    channel: 2
+    kinds:
+    - kind: mean
+      offset: -1.4939805505737633
+    - kind: variance
+      variance: 0.3
+  - exact-position: 99293
+    length: 18
+    channel: 3
+    kinds:
+    - kind: mean
+      offset: 1.200551296409627
+    - kind: variance
+      variance: 0.3
+  - exact-position: 99791
+    length: 19
+    channel: 0
+    kinds:
+    - kind: mean
+      offset: 1.5966249921779063
+    - kind: variance
+      variance: 0.3
+  - exact-position: 99796
+    length: 19
+    channel: 1
+    kinds:
+    - kind: mean
+      offset: -1.503989855241876
+    - kind: variance
+      variance: 0.3
+  - exact-position: 99791
+    length: 19
+    channel: 2
+    kinds:
+    - kind: mean
+      offset: 0.9073502785327114
+    - kind: variance
+      variance: 0.3
+  - exact-position: 99799
+    length: 19
+    channel: 3
+    kinds:
+    - kind: mean
+      offset: 0.6938432804669942
+    - kind: variance
+      variance: 0.3
+  - exact-position: 102714
+    length: 19
+    channel: 0
+    kinds:
+    - kind: mean
+      offset: 1.0702509108073603
+    - kind: variance
+      variance: 0.3
+  - exact-position: 102720
+    length: 19
+    channel: 1
+    kinds:
+    - kind: mean
+      offset: 1.3980691878871547
+    - kind: variance
+      variance: 0.3
+  - exact-position: 102709
+    length: 19
+    channel: 2
+    kinds:
+    - kind: mean
+      offset: -0.8205303820631858
+    - kind: variance
+      variance: 0.3
+  - exact-position: 102715
+    length: 19
+    channel: 3
+    kinds:
+    - kind: mean
+      offset: 1.3869130406941297
+    - kind: variance
+      variance: 0.3
+  - exact-position: 103000
+    length: 19
+    channel: 0
+    kinds:
+    - kind: mean
+      offset: -1.5921519727509001
+    - kind: variance
+      variance: 0.3
+  - exact-position: 103008
+    length: 19
+    channel: 1
+    kinds:
+    - kind: mean
+      offset: -0.6581937029799375
+    - kind: variance
+      variance: 0.3
+  - exact-position: 103007
+    length: 19
+    channel: 2
+    kinds:
+    - kind: mean
+      offset: 1.2913239419653912
+    - kind: variance
+      variance: 0.3
+  - exact-position: 103019
+    length: 19
+    channel: 3
+    kinds:
+    - kind: mean
+      offset: -1.262505052264237
+    - kind: variance
+      variance: 0.3
+  - exact-position: 103785
+    length: 22
+    channel: 0
+    kinds:
+    - kind: mean
+      offset: -1.4480063593351695
+    - kind: variance
+      variance: 0.3
+  - exact-position: 103790
+    length: 22
+    channel: 1
+    kinds:
+    - kind: mean
+      offset: 1.2920709611303467
+    - kind: variance
+      variance: 0.3
+  - exact-position: 103779
+    length: 22
+    channel: 2
+    kinds:
+    - kind: mean
+      offset: -1.5718071605433899
+    - kind: variance
+      variance: 0.3
+  - exact-position: 103786
+    length: 22
+    channel: 3
+    kinds:
+    - kind: mean
+      offset: -0.6516374161625792
+    - kind: variance
+      variance: 0.3
+  - exact-position: 106221
+    length: 20
+    channel: 0
+    kinds:
+    - kind: mean
+      offset: -1.0307221350724534
+    - kind: variance
+      variance: 0.3
+  - exact-position: 106226
+    length: 20
+    channel: 1
+    kinds:
+    - kind: mean
+      offset: 1.3354089022456093
+    - kind: variance
+      variance: 0.3
+  - exact-position: 106220
+    length: 20
+    channel: 2
+    kinds:
+    - kind: mean
+      offset: -0.7914477866173265
+    - kind: variance
+      variance: 0.3
+  - exact-position: 106227
+    length: 20
+    channel: 3
+    kinds:
+    - kind: mean
+      offset: -0.6777542818492851
+    - kind: variance
+      variance: 0.3
+  - exact-position: 106708
+    length: 25
+    channel: 0
+    kinds:
+    - kind: mean
+      offset: 1.2543288670752553
+    - kind: variance
+      variance: 0.3
+  - exact-position: 106702
+    length: 25
+    channel: 1
+    kinds:
+    - kind: mean
+      offset: -1.2490218691982917
+    - kind: variance
+      variance: 0.3
+  - exact-position: 106711
+    length: 25
+    channel: 2
+    kinds:
+    - kind: mean
+      offset: -1.0567925200877988
+    - kind: variance
+      variance: 0.3
+  - exact-position: 106703
+    length: 25
+    channel: 3
+    kinds:
+    - kind: mean
+      offset: -1.2240369528977042
+    - kind: variance
+      variance: 0.3
+  - exact-position: 106925
+    length: 25
+    channel: 0
+    kinds:
+    - kind: mean
+      offset: 1.557184552175063
+    - kind: variance
+      variance: 0.3
+  - exact-position: 106923
+    length: 25
+    channel: 1
+    kinds:
+    - kind: mean
+      offset: 1.1084511747691315
+    - kind: variance
+      variance: 0.3
+  - exact-position: 106920
+    length: 25
+    channel: 2
+    kinds:
+    - kind: mean
+      offset: -0.616193509853124
+    - kind: variance
+      variance: 0.3
+  - exact-position: 106915
+    length: 25
+    channel: 3
+    kinds:
+    - kind: mean
+      offset: -1.5494221961056378
+    - kind: variance
+      variance: 0.3
+  - exact-position: 107417
+    length: 23
+    channel: 0
+    kinds:
+    - kind: mean
+      offset: 1.4667207967466078
+    - kind: variance
+      variance: 0.3
+  - exact-position: 107419
+    length: 23
+    channel: 1
+    kinds:
+    - kind: mean
+      offset: -0.7250531418627558
+    - kind: variance
+      variance: 0.3
+  - exact-position: 107419
+    length: 23
+    channel: 2
+    kinds:
+    - kind: mean
+      offset: 1.352116396826577
+    - kind: variance
+      variance: 0.3
+  - exact-position: 107418
+    length: 23
+    channel: 3
+    kinds:
+    - kind: mean
+      offset: -1.4447739263286603
+    - kind: variance
+      variance: 0.3
+  - exact-position: 107918
+    length: 19
+    channel: 0
+    kinds:
+    - kind: mean
+      offset: -0.729499607954839
+    - kind: variance
+      variance: 0.3
+  - exact-position: 107914
+    length: 19
+    channel: 1
+    kinds:
+    - kind: mean
+      offset: 1.462424225725469
+    - kind: variance
+      variance: 0.3
+  - exact-position: 107916
+    length: 19
+    channel: 2
+    kinds:
+    - kind: mean
+      offset: 0.9158518399689547
+    - kind: variance
+      variance: 0.3
+  - exact-position: 107926
+    length: 19
+    channel: 3
+    kinds:
+    - kind: mean
+      offset: 1.4787250683912
+    - kind: variance
+      variance: 0.3
+  - exact-position: 109060
+    length: 19
+    channel: 0
+    kinds:
+    - kind: mean
+      offset: 1.1570909581817155
+    - kind: variance
+      variance: 0.3
+  - exact-position: 109041
+    length: 19
+    channel: 1
+    kinds:
+    - kind: mean
+      offset: 1.1490546524002105
+    - kind: variance
+      variance: 0.3
+  - exact-position: 109041
+    length: 19
+    channel: 2
+    kinds:
+    - kind: mean
+      offset: 1.3087841721490352
+    - kind: variance
+      variance: 0.3
+  - exact-position: 109058
+    length: 19
+    channel: 3
+    kinds:
+    - kind: mean
+      offset: 0.7363771118216932
+    - kind: variance
+      variance: 0.3
